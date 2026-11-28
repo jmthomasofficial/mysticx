@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>JM Thomas — MysticX &amp; Consciousness Engineered</title>
-  <meta name="description" content="Try MysticX Free (Western & Vedic astrology + 78-card Tarot), unlock MysticX Pro ($29 one-time), or grab the Consciousness Engineered 30-Day Field Manual ($27)." />
+  <meta name="description" content="Try MysticX free (Western &amp; Vedic astrology + 78-card Tarot), unlock MysticX Pro for $29 once, or get the Consciousness Engineered 30-Day Field Manual for $27." />
   <style>
     :root {
       --bg: #08080c;
@@ -25,51 +25,27 @@
       justify-content: center;
       padding: 36px 18px 56px;
     }
-    main {
-      width: 100%;
-      max-width: 460px;
-    }
-    header {
-      text-align: center;
-      margin-bottom: 28px;
-    }
+    main { width: 100%; max-width: 460px; }
+    header { text-align: center; margin-bottom: 26px; }
     .eyebrow {
-      font-size: 11px;
-      letter-spacing: 0.24em;
-      text-transform: uppercase;
-      color: var(--gold);
-      margin-bottom: 10px;
+      font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 10px;
     }
     h1 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-weight: 400;
-      font-size: 30px;
-      line-height: 1.15;
-      margin-bottom: 10px;
+      font-family: Georgia, "Times New Roman", serif; font-weight: 400;
+      font-size: 29px; line-height: 1.16; margin-bottom: 10px;
     }
-    .sub {
-      font-size: 14px;
-      line-height: 1.5;
-      color: var(--mist);
-    }
-    .stack {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
+    .sub { font-size: 14px; line-height: 1.5; color: var(--mist); }
+    .stack { display: flex; flex-direction: column; gap: 14px; }
+
     a.link-card {
-      display: block;
-      text-decoration: none;
-      color: inherit;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 18px 20px;
+      display: block; text-decoration: none; color: inherit;
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px 20px;
       transition: transform 0.14s ease, border-color 0.14s ease, background 0.14s ease;
     }
     a.link-card:hover {
-      transform: translateY(-1px);
-      border-color: var(--border-strong);
+      transform: translateY(-1px); border-color: var(--border-strong);
       background: rgba(226, 190, 114, 0.08);
     }
     a.link-card.primary {
@@ -77,105 +53,125 @@
       background: linear-gradient(180deg, rgba(226, 190, 114, 0.14), rgba(226, 190, 114, 0.05));
     }
     .row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 6px;
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 10px; margin-bottom: 7px;
     }
     .tag {
-      font-size: 10.5px;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
+      font-size: 10.5px; letter-spacing: 0.15em; text-transform: uppercase;
       color: var(--gold);
     }
     .price {
-      font-size: 12px;
-      font-weight: 600;
-      color: #0b0a0d;
-      background: var(--gold);
-      padding: 3px 9px;
-      border-radius: 999px;
-      white-space: nowrap;
+      font-size: 12px; font-weight: 700; color: #0b0a0d;
+      background: var(--gold); padding: 3px 9px;
+      border-radius: 999px; white-space: nowrap;
     }
     .price.free {
-      color: var(--gold);
-      background: rgba(226, 190, 114, 0.14);
+      color: var(--gold); background: rgba(226, 190, 114, 0.14);
       border: 1px solid var(--border);
     }
     .title {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 19px;
-      line-height: 1.25;
-      margin-bottom: 5px;
-      color: #fffaf0;
+      font-family: Georgia, "Times New Roman", serif; font-size: 19px;
+      line-height: 1.25; margin-bottom: 6px; color: #fffaf0;
     }
-    .desc {
-      font-size: 13px;
-      line-height: 1.45;
-      color: var(--mist);
+    .desc { font-size: 13px; line-height: 1.45; color: var(--mist); }
+
+    /* explicit call to action - the thing the first draft was missing */
+    .cta {
+      display: inline-flex; align-items: center; gap: 7px;
+      margin-top: 13px; font-size: 13px; font-weight: 650;
+      letter-spacing: 0.02em; color: var(--gold);
+      border-bottom: 1px solid rgba(226, 190, 114, 0.35);
+      padding-bottom: 2px;
     }
+    .primary .cta {
+      color: #0b0a0d; background: var(--gold);
+      border: 0; border-radius: 8px; padding: 9px 15px;
+    }
+    .cta .arw { font-size: 15px; line-height: 1; }
+
+    /* affiliate is a side door, not a product - give it less weight */
+    a.minor {
+      background: transparent;
+      border: 1px dashed rgba(212, 175, 100, 0.22);
+      padding: 14px 18px;
+    }
+    a.minor .title { font-size: 15px; margin-bottom: 3px; }
+    a.minor .desc { font-size: 12px; }
+    a.minor .cta { margin-top: 9px; font-size: 12px; }
+
+    .trust {
+      margin-top: 22px; padding: 15px 18px;
+      border: 1px solid rgba(212, 175, 100, 0.16);
+      border-radius: 12px; background: rgba(255,255,255,0.018);
+      font-size: 12.5px; line-height: 1.6; color: var(--mist);
+    }
+    .trust strong { color: var(--ivory); font-weight: 600; }
+    .trust a { color: var(--gold); text-decoration: none; }
+
     footer {
-      margin-top: 28px;
-      text-align: center;
-      font-size: 11.5px;
-      line-height: 1.5;
-      color: rgba(184, 176, 163, 0.65);
+      margin-top: 22px; text-align: center; font-size: 11.5px;
+      line-height: 1.6; color: rgba(184, 176, 163, 0.7);
     }
-    footer a {
-      color: var(--gold);
-      text-decoration: none;
-    }
+    footer a { color: var(--gold); text-decoration: none; }
   </style>
 </head>
 <body>
   <main>
     <header>
       <div class="eyebrow">JM Thomas Official</div>
-      <h1>Tools for Timing, Tarot &amp; Daily State</h1>
-      <p class="sub">Zero subscriptions. Run free in your browser or own lifetime tools outright.</p>
+      <h1>Timing, Tarot&nbsp;&amp;&nbsp;Daily&nbsp;State</h1>
+      <p class="sub">No subscriptions. Run free in your browser, or own the lifetime tools outright.</p>
     </header>
 
     <div class="stack">
       <a class="link-card primary" href="https://jmthomasofficial.github.io/mysticx/">
         <div class="row">
-          <span class="tag">Instant Browser App · No Signup</span>
+          <span class="tag">Browser App &middot; No Signup</span>
           <span class="price free">FREE</span>
         </div>
-        <div class="title">Try MysticX Free (3 Workspaces)</div>
-        <div class="desc">Western tropical + Vedic sidereal birth charts (within 0.6&Prime; of NASA JPL DE440) and seed-reproducible 78-card Tarot.</div>
+        <div class="title">Try MysticX Free</div>
+        <div class="desc">Western and Vedic birth charts side by side, plus a full 78-card tarot deck. Opens in your browser, no account, no ads.</div>
+        <span class="cta">Open it now <span class="arw">&rarr;</span></span>
       </a>
 
       <a class="link-card" href="https://whop.com/jmthomasofficial/mysticx-pro-ten-divinatory-workspaces">
         <div class="row">
-          <span class="tag">Lifetime Access · Zero Monthly Fees</span>
-          <span class="price">$29 Once</span>
+          <span class="tag">Lifetime &middot; No Monthly Fee</span>
+          <span class="price">$29 once</span>
         </div>
-        <div class="title">MysticX Pro — All 10 Workspaces</div>
-        <div class="desc">Unlocks BaZi, Zi Wei Purple Star, Qi Men timing compass, Feng Shui, Love compatibility, Arithmos Gematria &amp; Iconography.</div>
+        <div class="title">MysticX Pro &mdash; All 10 Workspaces</div>
+        <div class="desc">Adds BaZi four pillars, Zi Wei, Qi Men timing, Feng Shui, love compatibility, numerology and a sacred iconography atlas.</div>
+        <span class="cta">Unlock Pro for $29 <span class="arw">&rarr;</span></span>
       </a>
 
       <a class="link-card" href="https://whop.com/jmthomasofficial/consciousness-engineered-30-day-field-manual">
         <div class="row">
-          <span class="tag">98-Page PDF · SATS &amp; Neville Schedule</span>
-          <span class="price">$27 Once</span>
+          <span class="tag">98-Page PDF &middot; SATS Schedule</span>
+          <span class="price">$27 once</span>
         </div>
-        <div class="title">Consciousness Engineered: 30-Day Field Manual</div>
-        <div class="desc">Morning reset, midday check, and 10-minute bedtime SATS protocol mapped day by day so your state holds past Thursday.</div>
+        <div class="title">Consciousness Engineered</div>
+        <div class="desc">The 30-day field manual: a morning reset, a midday check, and a 10-minute bedtime SATS session, mapped day by day.</div>
+        <span class="cta">Get the manual for $27 <span class="arw">&rarr;</span></span>
       </a>
 
-      <a class="link-card" href="https://whop.com/jmthomasofficial/">
+      <a class="link-card minor" href="https://whop.com/jmthomasofficial/">
         <div class="row">
-          <span class="tag">Creators &amp; Affiliates</span>
-          <span class="price free">50% Payout</span>
+          <span class="tag">For Creators</span>
+          <span class="price free">50%</span>
         </div>
-        <div class="title">Full Storefront &amp; 50% Affiliate Portal</div>
-        <div class="desc">Earn 50% on every sale &mdash; $13.50 on the CE Manual, $14.50 on MysticX Pro.</div>
+        <div class="title">Affiliate Program</div>
+        <div class="desc">Earn 50% per sale &mdash; $13.50 on the manual, $14.50 on Pro.</div>
+        <span class="cta">See the program <span class="arw">&rarr;</span></span>
       </a>
     </div>
 
+    <div class="trust">
+      <strong>Both paid tools come with a 30-day refund.</strong> Run them for a month; if nothing moved, say so and it is refunded.
+      Questions before you buy? Email <a href="mailto:jmthomasofficial@gmail.com">jmthomasofficial@gmail.com</a> and you get a reply the same day.
+    </div>
+
     <footer>
-      Educational and personal reflection tools only. Results vary by individual practice.<br />
+      Educational and personal reflection tools only. Results vary with practice.<br />
       <a href="https://www.jmthomasofficial.com/">JMThomasOfficial.com</a>
     </footer>
   </main>
